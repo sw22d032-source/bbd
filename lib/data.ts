@@ -96,6 +96,21 @@ export type PortfolioCategory = (typeof PORTFOLIO_CATEGORIES)[number]["key"];
 
 export const PORTFOLIO = [
   {
+    id: "irves-math",
+    title: "Ирвэс Математик",
+    slug: "irves-math",
+    category: "web" as const,
+    categoryLabel: "Вэб",
+    desc: "Хүүхдэд зориулсан, монгол хэл дээрх тоглоомон математикийн хичээл. Утсан дээр апп шиг ажилладаг.",
+    features: ["Тоглоомоор математик сурах", "Монгол хэл дээр", "Утсанд тохирсон дизайн"],
+    stack: ["HTML", "CSS", "JavaScript"],
+    color: "from-cyan to-blue-500",
+    icon: "🐆",
+    github: null,
+    demo: "https://irves-math.netlify.app/",
+    featured: true,
+  },
+  {
     id: "lms",
     title: "Хичээлийн хуваарь гаргах систем",
     slug: "class-schedule-system",
@@ -181,7 +196,7 @@ export const PORTFOLIO = [
     stack: ["Next.js", "Node.js", "PostgreSQL"],
     color: "from-violet to-cyan",
     icon: "🏕️",
-    github: "https://github.com/boldmnx/resort-booking",
+    github: "https://github.com/dawaaaaaa8/diplom2026",
     demo: null,
     featured: true,
   },
